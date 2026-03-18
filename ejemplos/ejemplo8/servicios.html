@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<title>Estilo Responsivo</title>
+	<link rel="stylesheet" type="text/css" href="css/interno.css">
+	<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+	<script>
+		document.addEventListener("DOMContentLoaded", function() {
+    const slides = document.querySelector('.slides');
+    const totalSlides = document.querySelectorAll('.slide').length;
+    let index = 0;
+
+    setInterval(() => {
+        index = (index + 1) % totalSlides;
+        slides.style.transform = `translateX(-${index * 100}%)`;
+    }, 3000);
+});
+	</script>
+	<header>
+		<h1>Mi Pagina Web Responsiva</h1>
+		<div class="menu-icon" onclick="toggleMenu()">&#9776;</div>
+		<nav id="navMenu">
+			<ul>
+				<li><a href="index.html">Inicio</a></li>
+				<li><a href="acercade.html">Acerca de</a></li>
+				<li><a href="servicios.html">Servicios</a></li>
+				<li><a href="contacto.html">Contactos</a></li>
+			</ul>
+		</nav>
+	</header>
+
+<section class="slider">
+    <div class="slides">
+        <div class="slide">
+            <img src="img/slide1.jpg" alt="Slide1">
+        </div>
+        <div class="slide">
+            <img src="img/slide2.jpg" alt="Slide2">
+        </div>
+        <div class="slide">
+            <img src="img/slide3.jpg" alt="Slide3">
+        </div>
+    </div>
+</section>
+	<! ---Terminando slider--- !>
+
+    <div class="container">
+        <div class="full-content">
+        	<h2>Servicios</h2>
+        	<p>Aqui va el contenido completo de la pagina. Puede incluir texto, imagenes, tablas, formularios o lo que desee.
+        	</p>
+        </div>
+    </div>
+	<div class="sidebar">
+		<div class="sidebar-content">
+			<div class="video-section">
+			<h3>Video Destacado</h3>
+			<div class="video-container">
+				<iframe width="560" height="315" src="https://www.youtube.com/embed/VknBhl7LGW0?si=VZ8-I9H5vsNk3geE" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+			</div>
+		    </div>
+		    <div class="info-sidebar">
+		    	<h3>¿Sabias que?</h3>
+		    	<p>Nuestro sitio esta diseñado con HTML, CSS3 y Javascript.
+		    		Es completamente responsivo y adaptable a dispositivos moviles.
+		    	</p>
+		    	<ul>
+		    		<li>Diseño moderno</li>
+		    		<li>Diseño moderno</li>
+		    		<li>Diseño moderno</li>
+		    		<li>Diseño moderno</li>
+		    	</ul>
+		    </div>
+	    </div>
+	</div>
+</body>
+<footer>
+	<p>Derechos de autor &copy; 2026 - Mi pagina Web</p>
+</footer>
+<script>
+	function toggleMenu() {
+		const navMenu = document.getElementById("navMenu");
+		navMenu.classList.toggle("responsive");
+	}
+</script>
+<div class="floating-social">
+	<a href="#"><i class="fab fa-facebook-f"></i>
+	<a href="#"><i class="fab fa-instagram"></i>
+	<a href="#"><i class="fab fa-facebook"></i>
+</div>
+</body>
+</html>

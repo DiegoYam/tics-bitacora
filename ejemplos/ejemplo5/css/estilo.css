@@ -1,0 +1,50 @@
+#principal {
+	width: 900px;
+	height: auto; overflow: hidden;
+	border: 2px solid #000;
+	margin: auto;
+}
+
+.texto{
+	font-family: comic sans MS;
+	font-size: 20px;
+	font-weight: bold;
+	font-style: italic;
+	color: #FFF;
+	background-color: #16C3CC;
+	border-style: solid;
+	border-color: #1920B3;
+	border-width: 6px;
+	margin: 4px;
+	padding: 10px;
+	border-radius: 14px;
+}
+.texto1{
+	font-family: Arial;
+	font-size: 15px;
+	font-weight: bold;
+	font-style: italic;
+	color: #FFF;
+	background-color: #E5BEBE;
+	border-style: solid;
+	border-color: #1920B3;
+	border-width: 6px;
+	margin: 4px;
+	padding: 10px;
+	border-radius: 14px;
+}
+.texto2{
+	font-family: Times New Roman;
+	font-size: 10px;
+	font-weight: bold;
+	font-style: italic;
+	color: #FFF;
+	background-color: #E5BEDD
+;
+	border-style: solid;
+	border-color: #CFA1E3;
+	border-width: 6px;
+	margin: 4px;
+	padding: 10px;
+	border-radius: 14px;
+}
